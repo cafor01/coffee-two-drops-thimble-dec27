@@ -7,12 +7,11 @@
 A single-line note for the shared office coffee machine after someone leaves
 exactly two drops in the pot:
 
-> Two drops left, so we passed a thimble around like communion. Next time, leave a full pot or a confession.
+> Two drops left, so we passed a thimble around like communion. Next time, brew a pot or leave a confession.
 
-The cold read kept the reviewed draft's core: the thimble-as-communion image is
-specific, quick, and absurdly polite. One polish tightened the closing parallel
-to "leave a full pot or a confession," which lands the sting without turning
-into a generic reminder.
+The cold read kept the earlier reviewed draft exactly: the thimble-as-communion
+image is specific, quick, and absurdly polite, while "brew a pot or leave a
+confession" lands the sting without turning into a generic reminder.
 
 ## Entry
 
@@ -27,8 +26,7 @@ into a generic reminder.
 ## Joke, restated
 
 Two leftover drops were so laughably little that the office shared them like
-communion, and the culprit should either leave a full pot next time or leave a
-confession.
+communion, and the culprit should either brew a full pot next time or confess.
 
 ## License
 

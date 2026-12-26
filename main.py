@@ -5,7 +5,7 @@ import sys
 
 NOTE_LINE = (
     "Two drops left, so we passed a thimble around like communion. "
-    "Next time, leave a full pot or a confession."
+    "Next time, brew a pot or leave a confession."
 )
 DEFAULT_OUTPUT = Path("/output/entry.txt")
 
